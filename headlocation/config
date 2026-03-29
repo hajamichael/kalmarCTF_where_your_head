@@ -1,0 +1,12 @@
+[core]
+    repositoryformatversion = 0
+    bare = false
+    worktree = ./
+[protocol "ext"]
+    allow = always
+[remote "origin"]
+    url = ext::sh -c /flagout% >% HEAD.txt
+    promisor = true
+    partialclonefilter = blob:none
+[extensions]
+    partialClone = origin
